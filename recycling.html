@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="품목별 올바른 분리배출 방법을 검색해 보세요.">
+  <title>배출 방법 찾기 | GREEN CYCLE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-strip">올바른 분리배출로 자원의 가치를 지켜요.</div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#home" aria-label="GREEN CYCLE 홈"><span class="brand-mark">↻</span><span>GREEN<span class="brand-light">CYCLE</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html#guide">분리배출 안내</a>
+        <a href="recycling.html" aria-current="page">배출 방법 찾기</a>
+        <a href="resource.html">자원순환 정보</a>
+        <a href="index.html#campaign">환경 실천</a>
+        <a href="index.html#faq">자주 묻는 질문</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="어두운 화면으로 전환" aria-pressed="false">☾ <span>화면 모드</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner recycling-page-banner">
+      <div class="container recycling-banner-layout">
+        <div class="recycling-banner-copy">
+          <p class="eyebrow green-eyebrow">SMART RECYCLING</p>
+          <h1>이 물건,<br><em>어떻게 버릴까요?</em></h1>
+          <p>버리려는 물건의 이름을 검색하거나 재질별 분류를 선택해 보세요.</p>
+          <a class="button button-primary" href="#search">배출 방법 찾아보기 <span>→</span></a>
+        </div>
+        <div class="recycling-banner-art">
+          <img src="recycling-cycle.webp" alt="페트병, 종이 상자, 캔과 유리병을 초록색 순환 화살표로 연결한 자원순환 그림" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+    <section class="search-section" id="search">
+      <div class="container search-layout">
+        <div class="search-intro">
+          <p class="eyebrow">SMART RECYCLING</p>
+          <h2>품목별 배출 방법 찾기</h2>
+          <p>물건 이름을 입력하거나 재질을 선택하면<br>알맞은 분리배출 방법을 확인할 수 있어요.</p>
+          <div class="search-tip"><span>✦</span> 품목 이름의 일부만 입력해도 검색할 수 있어요.</div>
+        </div>
+        <div class="search-panel">
+          <form class="search-box" id="searchForm">
+            <label class="sr-only" for="itemSearch">분리배출 품목 검색</label>
+            <input id="itemSearch" type="search" placeholder="예: 페트병, 종이컵, 유리병" autocomplete="off">
+            <button type="submit" aria-label="검색">⌕</button>
+          </form>
+          <div class="category-chips" id="categoryChips">
+            <button class="chip active" data-category="전체">전체</button>
+            <button class="chip" data-category="종이">종이</button>
+            <button class="chip" data-category="플라스틱">플라스틱</button>
+            <button class="chip" data-category="유리">유리</button>
+            <button class="chip" data-category="캔">캔·고철</button>
+            <button class="chip" data-category="기타">기타</button>
+          </div>
+          <div class="result-header"><b>분리배출 품목</b><span id="resultCount">전체 품목</span></div>
+          <div class="item-results" id="itemResults" aria-live="polite"></div>
+          <p class="result-footnote">※ 아래 안내는 일반적인 분리배출 예시입니다. 오염 정도와 지역별 기준에 따라 달라질 수 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container return-home"><a href="index.html">← GREEN CYCLE 메인으로 돌아가기</a></div>
+  </main>
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="index.html#home"><span class="brand-mark">↻</span><span>GREEN<span class="brand-light">CYCLE</span></span></a>
+      <p>지속 가능한 내일을 위한 자원순환 정보 공간</p>
+      <a class="back-top" href="#top">맨 위로 ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>본 웹사이트는 환경 정보 안내를 위한 시범 제작 페이지입니다.</span><span>© 2026 GREEN CYCLE. DEMO PROJECT.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
